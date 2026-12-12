@@ -1,0 +1,18 @@
+# Sinux x86_64 target configuration
+
+ac_cv_func_fork=no
+ac_cv_func_vfork=no
+ac_cv_func_pthread_create=no
+
+ac_cv_func_mmap=no
+ac_cv_func_munmap=no
+
+ac_cv_func_getrandom=no
+ac_cv_func_clock_gettime=no
+
+ac_cv_func_setlocale=no
+ac_cv_func_nanosleep=no
+
+ac_cv_func_dlopen=no
+ac_cv_func_dlsym=no
+
